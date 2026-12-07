@@ -4,6 +4,9 @@
 
 Pick up unfinished work in Codex or DSH NEXT after a session ends unexpectedly. The next agent can skip checks with valid evidence and focus on the first unresolved step.
 
+> **下载**：[v0.9.0 Windows x64 ZIP](https://github.com/Lee2277-t/agent-handoff-relay/releases/latest)（不再需要先点进预发布页）。
+>
+> **可复现性**：ZIP 内含 bundled Python，二进制无法与源码逐字节对账；仓库只保留了初版与发布两次提交，不含完整开发历史。需要审计二进制时，请自行用仓库源码打包。
 ## Try the Windows demo
 
 Extract the Windows x64 ZIP and run this in PowerShell from the extracted folder.
