@@ -1,5 +1,7 @@
 # Agent Handoff Relay
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/Lee2277-t/agent-handoff-relay?display_name=tag)](https://github.com/Lee2277-t/agent-handoff-relay/releases)
+
 [简体中文](README.zh-CN.md)
 
 Pick up unfinished work in Codex or DSH NEXT after a session ends unexpectedly. The next agent can skip checks with valid evidence and focus on the first unresolved step.
